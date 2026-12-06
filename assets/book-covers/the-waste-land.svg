@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-labelledby="coverTitle">
+  <title id="coverTitle">The Waste Land by T. S. Eliot book cover</title>
+  <defs>
+    <linearGradient id="wlPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2e9d5"/>
+      <stop offset=".55" stop-color="#e9dcc2"/>
+      <stop offset="1" stop-color="#dfcfb1"/>
+    </linearGradient>
+    <linearGradient id="wlArt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c2a47d"/>
+      <stop offset="1" stop-color="#8f6b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#wlPaper)"/>
+  <rect x="22" y="22" width="356" height="556" fill="none" stroke="#584535" stroke-width="2"/>
+  <rect x="31" y="31" width="338" height="538" fill="none" stroke="#584535" stroke-width=".8"/>
+  <g fill="#3d3125" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="200" y="92" font-size="29" letter-spacing="2">THE WASTE</text>
+    <text x="200" y="128" font-size="29" letter-spacing="2">LAND</text>
+    <text x="200" y="158" font-size="11" letter-spacing="5" opacity=".75">T. S. ELIOT</text>
+  </g>
+  <g>
+    <rect x="78" y="198" width="244" height="208" fill="url(#wlArt)"/>
+    <path d="M78 362l58-85 41 52 34-37 48 48 63-44v110H78Z" fill="#6f513a" opacity=".85"/>
+    <circle cx="268" cy="254" r="33" fill="#e6d7bb" opacity=".7"/>
+    <path d="M78 198h244v208H78z" fill="none" stroke="#584535" stroke-width="1.5"/>
+    <path d="M100 380c36-8 67-5 99 8M188 230c10 26 8 54-4 81M290 300c-15 9-27 22-33 39" stroke="#3f3025" stroke-width="1.5" fill="none" opacity=".65"/>
+  </g>
+  <g fill="#3d3125" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <path d="M150 446h100" stroke="#584535" stroke-width="1"/>
+    <text x="200" y="488" font-size="16" letter-spacing="4">T. S. ELIOT</text>
+    <text x="200" y="526" font-size="10" letter-spacing="3" opacity=".7">FIRST PUBLISHED 1922</text>
+    <text x="200" y="552" font-size="10" letter-spacing="2" opacity=".55">DIGITAL LIBRARY EDITION</text>
+  </g>
+</svg>

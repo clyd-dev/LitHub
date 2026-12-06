@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-root="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Help Center for the AB English Program digital library: searching, filters, formats, reading copies, citation examples, accessibility, and contact.">
+  <meta name="theme-color" content="#123B68">
+  <title>Help Center — Digital Library &amp; Information Hub</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/help.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Digital Library and Information Hub — go to homepage">
+        <img class="brand-logo" src="../assets/images/logo.svg" alt="" width="50" height="50">
+        <span class="brand-text">
+          <span class="brand-title">Digital Library &amp; Information Hub</span>
+          <span class="brand-subtitle">AB English Program</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link" href="catalogue.html">Catalogue</a></li>
+          <li><a class="nav-link" href="collections.html">Collections</a></li>
+          <li><a class="nav-link" href="resources.html">Resources</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a class="btn btn-primary" href="catalogue.html">Browse Library</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-banner" aria-labelledby="help-title">
+      <div class="container">
+        <div class="page-banner-inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol class="breadcrumb-list">
+              <li><a href="../index.html">Home</a></li>
+              <li aria-current="page">Help Center</li>
+            </ol>
+          </nav>
+
+          <h1 id="help-title">Help Center</h1>
+          <p class="page-intro">Answers to common questions about searching, formats, access, and using library records. Search the questions below or browse by topic.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HELP CONTENT ================= -->
+    <section class="section" aria-labelledby="help-topics-title">
+      <div class="container help-layout">
+        <aside class="help-toc" aria-labelledby="help-topics-title">
+          <h2 class="help-toc-title" id="help-topics-title">Topics</h2>
+          <nav aria-label="Help topics">
+            <ul class="help-toc-list">
+              <li><a href="#getting-started" data-help-toc="getting-started">Getting started</a></li>
+              <li><a href="#searching" data-help-toc="searching">Searching &amp; filters</a></li>
+              <li><a href="#formats" data-help-toc="formats">Formats &amp; access</a></li>
+              <li><a href="#reading" data-help-toc="reading">Reading &amp; citing</a></li>
+              <li><a href="#accessibility" data-help-toc="accessibility">Accessibility</a></li>
+              <li><a href="#contact-help" data-help-toc="contact-help">Contact</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <div class="help-main">
+          <div class="help-tools">
+            <form class="help-search" id="help-search-form" role="search">
+              <span class="search-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m20 20-3.6-3.6"></path>
+                </svg>
+              </span>
+              <label class="sr-only" for="help-search-input">Search help questions</label>
+              <input id="help-search-input" type="search" placeholder="Search help questions..." autocomplete="off">
+            </form>
+            <div class="help-actions">
+              <button class="help-toggle" id="help-expand" type="button">Expand all</button>
+              <button class="help-toggle" id="help-collapse" type="button">Collapse all</button>
+            </div>
+          </div>
+
+          <p class="help-result-count" id="help-result-count" role="status" aria-live="polite">Loading help topics…</p>
+
+          <div class="help-empty" id="help-empty" hidden>
+            <p>No help questions match that search.</p>
+            <button class="btn btn-outline" id="help-clear" type="button">Clear search</button>
+          </div>
+
+          <section class="help-section" id="getting-started" data-help-section="getting-started" aria-labelledby="getting-started-title">
+            <h2 id="getting-started-title">Getting started</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>What can I find in the library?</summary>
+                <div class="faq-body">
+                  <p>The catalogue lists books, poetry, grammar guides, and study guides selected for the AB English Program. Each record includes a description, category, resource type, publication year, formats, and availability.</p>
+                  <p>Start from the <a href="catalogue.html">full catalogue</a> or choose a focused path in <a href="collections.html">Collections</a>.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Do I need an account to use the library?</summary>
+                <div class="faq-body">
+                  <p>No. There is no sign-in, no payment, and no personal profile. The catalogue is open to anyone who opens the site.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do I open a resource?</summary>
+                <div class="faq-body">
+                  <p>Select any book card to open its details. The panel shows the cover, description, formats, availability, and rights note. If a reading copy is available, a <strong>Read now</strong> or <strong>Download</strong> button appears.</p>
+                  <p>You can also open a standalone details page by choosing a title from the catalogue.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do I suggest a title for the collection?</summary>
+                <div class="faq-body">
+                  <p>Use the <a href="contact.html">contact form</a> and choose <strong>Suggest a resource</strong>. Include the title, author, and the course or topic it supports if you can.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="help-section" id="searching" data-help-section="searching" aria-labelledby="searching-title">
+            <h2 id="searching-title">Searching &amp; filters</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>What does the search look at?</summary>
+                <div class="faq-body">
+                  <p>Search checks the title, author, category, resource type, description, keywords, and publication year. Every word you type must match somewhere in the record.</p>
+                  <p>Try a short keyword first — <code>poetry</code>, <code>grammar</code>, or an author's surname — then narrow the results with filters.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do multiple filters combine?</summary>
+                <div class="faq-body">
+                  <p>Choosing two values in the same group shows records that match either value. Adding a filter from another group then narrows the results further.</p>
+                  <p>For example, selecting <strong>Poetry</strong> and <strong>Fiction</strong> shows both categories; adding <strong>ePUB</strong> keeps only records in either category that also list ePUB.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Why do I get no results?</summary>
+                <div class="faq-body">
+                  <p>Your keyword may not appear in any record, or the filters may be too narrow. Remove a filter chip, shorten the keyword, or choose <strong>Clear all</strong> to start again.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Can I share or bookmark a search?</summary>
+                <div class="faq-body">
+                  <p>Yes. The catalogue updates the address bar with your query, filters, and sort order. Copy the URL to share the same view, or bookmark it for later.</p>
+                  <p>The page supports <code>q</code>, <code>category</code>, <code>type</code>, <code>format</code>, and <code>sort</code> parameters.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How does sorting work?</summary>
+                <div class="faq-body">
+                  <p>You can sort by title A–Z or Z–A, author A–Z, or the date a record was added (newest or earliest). Filters stay applied when you change the sort order.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="help-section" id="formats" data-help-section="formats" aria-labelledby="formats-title">
+            <h2 id="formats-title">Formats &amp; access</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>Which formats are listed?</summary>
+                <div class="faq-body">
+                  <p>Records currently use <strong>PDF</strong> and <strong>ePUB</strong>. A record can list both. Use the format filter to find a specific edition, or select a title to see its formats in the details panel.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What does “Catalogue record available” mean?</summary>
+                <div class="faq-body">
+                  <p>It means the record is complete and can be used for discovery and citation. It does not always mean a reading copy is attached. When a copy is not yet available, the details panel says <strong>Reading copy coming soon</strong>.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Why can't I download some titles?</summary>
+                <div class="faq-body">
+                  <p>A download button appears only when the record has a working file link. Sample records without a file show a note instead of a dead button.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What is a sample record?</summary>
+                <div class="faq-body">
+                  <p>Sample records are teaching and demonstration content created for this site. Their cover art is original placeholder artwork, not a scanned published cover. The details panel labels them as sample records.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What does the rights note mean?</summary>
+                <div class="faq-body">
+                  <p>The rights note tells you whether a text is in the public domain or is a sample educational record. Check it before copying, printing, or republishing a text. Public-domain status can also vary by country.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="help-section" id="reading" data-help-section="reading" aria-labelledby="reading-title">
+            <h2 id="reading-title">Reading &amp; citing</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>How should I read a poem closely?</summary>
+                <div class="faq-body">
+                  <ol>
+                    <li>Read the poem aloud once without stopping.</li>
+                    <li>Identify the speaker, situation, and setting.</li>
+                    <li>Annotate images, repeated words, and shifts in tone or form.</li>
+                    <li>Write a one-sentence claim about what the poem is doing.</li>
+                    <li>Choose two or three pieces of evidence and explain how they support the claim.</li>
+                  </ol>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do I take useful notes?</summary>
+                <div class="faq-body">
+                  <p>Record three things for each passage you might use: the quotation, the page or line number, and your own comment. Keeping your comment separate from the quotation makes it much easier to build an argument later.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do I cite a book in MLA style?</summary>
+                <div class="faq-body">
+                  <p>Use the author, title, publication year, and publisher if available. For example:</p>
+                  <p><code>Austen, Jane. Pride and Prejudice. 1813.</code></p>
+                  <p>If you used a specific edition, cite that edition and include the publisher and year printed on its title or copyright page.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How do I cite a poem or a page from this site?</summary>
+                <div class="faq-body">
+                  <p>For a poem in an anthology, cite the poet, the poem title, the anthology, the editor, the publisher, and the year. For a page from this site, use the page title, the site name, the program, the date you accessed it, and the URL.</p>
+                  <p>See the citation examples below for a starting template.</p>
+                </div>
+              </details>
+            </div>
+
+            <div class="citation-card" id="citation">
+              <h3>MLA-style examples</h3>
+              <p>These are basic templates, not a substitute for your instructor's citation requirements. Check the edition you actually used.</p>
+              <div class="citation-list">
+                <div class="citation-entry">
+                  <span class="citation-label">Book</span>
+                  Austen, Jane. <em>Pride and Prejudice</em>. 1813.
+                </div>
+                <div class="citation-entry">
+                  <span class="citation-label">Poem in an anthology</span>
+                  Eliot, T. S. “The Waste Land.” <em>Collected Poems 1909–1962</em>, Faber and Faber, 1963.
+                </div>
+                <div class="citation-entry">
+                  <span class="citation-label">Web page</span>
+                  Author or Organization. “Page Title.” <em>Digital Library &amp; Information Hub</em>, AB English Program, publication or access date, URL.
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="help-section" id="accessibility" data-help-section="accessibility" aria-labelledby="accessibility-title">
+            <h2 id="accessibility-title">Accessibility</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>Can I use the site with a keyboard?</summary>
+                <div class="faq-body">
+                  <p>Yes. Use <strong>Tab</strong> to move between links, filters, and buttons, <strong>Enter</strong> or <strong>Space</strong> to activate them, and <strong>Escape</strong> to close the book details panel, the mobile menu, or an open help question.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Can I change the text size?</summary>
+                <div class="faq-body">
+                  <p>Yes. Use your browser's zoom controls (usually <strong>Ctrl</strong> and <strong>+</strong> or <strong>Ctrl</strong> and <strong>−</strong> on Windows). The layout is designed to reflow rather than clip when text is enlarged.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Does the site respect reduced motion?</summary>
+                <div class="faq-body">
+                  <p>The catalogue skips smooth scrolling when your device requests reduced motion. Hover effects remain subtle, and no content depends on animation to be usable.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>How does the site support screen readers?</summary>
+                <div class="faq-body">
+                  <p>Pages use one main heading, labeled form fields, a skip link, visible focus styles, and live regions for result counts and form status. The book details panel traps focus while it is open and returns focus to the card that opened it.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="help-section" id="contact-help" data-help-section="contact-help" aria-labelledby="contact-help-title">
+            <h2 id="contact-help-title">Contact</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>How do I report a broken link or incorrect record?</summary>
+                <div class="faq-body">
+                  <p>Use the <a href="contact.html">contact form</a> and choose <strong>Report a record issue</strong>. Include the title and the page URL so the record can be found quickly.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Where can I read the privacy policy?</summary>
+                <div class="faq-body">
+                  <p>The <a href="privacy.html">privacy policy</a> explains what the site does and does not collect, how search links work, and which external services the font files use.</p>
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Can I request a title that is not in the catalogue?</summary>
+                <div class="faq-body">
+                  <p>Yes. Use the contact form and choose <strong>Suggest a resource</strong>. Include the title, author, and the course or topic it would support.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">© <span id="copyright-year">2026</span> Digital Library &amp; Information Hub</span>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <span>AB English Program</span>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="help.html">Help</a>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </footer>
+</body>
+</html>

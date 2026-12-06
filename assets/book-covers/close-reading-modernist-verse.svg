@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-labelledby="coverTitle">
+  <title id="coverTitle">Close Reading Modernist Verse by Dr. Elena Reyes journal article cover</title>
+  <defs>
+    <linearGradient id="crBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a477a"/>
+      <stop offset=".6" stop-color="#123b68"/>
+      <stop offset="1" stop-color="#0b2542"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#crBg)"/>
+  <rect x="26" y="26" width="348" height="548" fill="none" stroke="#9ec0e6" stroke-width="1.8" opacity=".6"/>
+  <rect x="48" y="52" width="136" height="28" rx="14" fill="#dce6f5"/>
+  <text x="116" y="70" fill="#123b68" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" text-anchor="middle">JOURNAL ARTICLE</text>
+  <g fill="#ffffff" font-family="Georgia, 'Times New Roman', serif">
+    <text x="48" y="152" font-size="32" font-weight="700">Close Reading</text>
+    <text x="48" y="194" font-size="32" font-weight="700">Modernist</text>
+    <text x="48" y="236" font-size="32" font-weight="700">Verse</text>
+  </g>
+  <path d="M48 264h140" stroke="#9ec0e6" stroke-width="2"/>
+  <g fill="#dbe7f6" font-family="Arial, sans-serif">
+    <text x="48" y="304" font-size="15">Form, Allusion, and</text>
+    <text x="48" y="328" font-size="15">Fragmentation in 1920s Poetry</text>
+  </g>
+  <g stroke="#9ec0e6" stroke-width="1.2" opacity=".35">
+    <line x1="48" y1="380" x2="352" y2="380"/>
+    <line x1="48" y1="402" x2="310" y2="402"/>
+    <line x1="48" y1="424" x2="336" y2="424"/>
+  </g>
+  <g fill="#ffffff" font-family="Arial, sans-serif">
+    <text x="48" y="492" font-size="16" font-weight="700" letter-spacing="1">DR. ELENA REYES</text>
+    <text x="48" y="524" font-size="12" fill="#bdd3ee" letter-spacing="1.5">AB ENGLISH REVIEW · 2024</text>
+  </g>
+</svg>

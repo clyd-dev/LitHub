@@ -1,0 +1,732 @@
+/* =========================================================
+   Digital Library & Information Hub — AB English Program
+   Responsive stylesheet
+   ---------------------------------------------------------
+   Desktop-first overrides for laptops, tablets, and phones.
+
+   Breakpoints
+   1180px — compact desktop
+   1240px — tablet navigation (hamburger)
+   1024px — tablet layout
+    900px — small tablet
+    720px — phone layout
+    560px — compact phone (horizontal book cards)
+    520px — small phone layout
+   ========================================================= */
+
+/* ---------- Compact desktop ---------- */
+@media (max-width: 1180px) {
+  .nav-list {
+    gap: 22px;
+  }
+
+  .hero {
+    padding: 48px 48px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 3.5vw, 2.65rem);
+  }
+}
+
+/* ---------- Tablet navigation: switch to hamburger ---------- */
+@media (max-width: 1240px) {
+  .header-inner {
+    position: relative;
+    gap: 20px;
+    padding-block: 18px;
+  }
+
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+  .primary-nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    left: 0;
+    z-index: 120;
+    padding: 12px 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--white);
+    box-shadow: 0 24px 60px rgba(20, 35, 61, 0.16);
+  }
+
+  .primary-nav.is-open {
+    display: block;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 12px 12px;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+
+  .nav-link:hover {
+    background-color: #f4f7fa;
+  }
+
+  .nav-link.is-active::after {
+    display: none;
+  }
+
+  .nav-link.is-active {
+    background-color: #eef3f9;
+    font-weight: 600;
+    color: var(--navy);
+  }
+
+  .nav-cta {
+    margin: 10px 0 0;
+  }
+
+  .nav-cta .btn {
+    width: 100%;
+    padding-block: 13px;
+  }
+}
+
+/* ---------- Tablet layout ---------- */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 44px 40px;
+    min-height: 360px;
+  }
+
+  .hero-content {
+    max-width: 720px;
+  }
+
+  .hero-search {
+    max-width: 680px;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .category-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .catalogue-layout {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .filter-panel {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .filter-groups {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 24px;
+  }
+
+  .filter-group + .filter-group {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detail-layout {
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  .help-layout,
+  .legal-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 28px;
+  }
+}
+
+/* ---------- Small tablet ---------- */
+@media (max-width: 900px) {
+  .hero {
+    padding: 40px 32px;
+    min-height: 340px;
+    background-position: center 48%;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.85rem, 4.6vw, 2.4rem);
+  }
+
+  .hero-subtitle {
+    margin-bottom: 22px;
+    font-size: 15px;
+  }
+
+  .section {
+    padding-top: 40px;
+  }
+
+  .section-head {
+    margin-bottom: 22px;
+  }
+
+  .book-cover {
+    width: 106px;
+    height: 159px;
+  }
+
+  .category-card {
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .category-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .category-name {
+    font-size: 20px;
+  }
+
+  .search-results {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-grid {
+    gap: 18px;
+  }
+
+  .path-grid,
+  .guide-grid,
+  .value-grid {
+    gap: 16px;
+  }
+
+  .guide-card,
+  .path-card,
+  .value-card {
+    padding: 22px;
+  }
+
+  .about-lead,
+  .about-split,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .help-layout,
+  .legal-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .help-toc,
+  .legal-toc {
+    position: static;
+  }
+
+  .help-toc-list,
+  .legal-toc ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .help-toc-list a,
+  .legal-toc a {
+    padding: 6px 10px;
+    border: 1px solid var(--line);
+    background-color: var(--white);
+  }
+
+  .detail-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .detail-cover-panel {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 360px;
+    margin-inline: auto;
+  }
+
+  .detail-cover {
+    width: 180px;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Phone layout ---------- */
+@media (max-width: 720px) {
+  :root {
+    --page-gutter: 16px;
+  }
+
+  .header-inner {
+    padding-block: 16px;
+  }
+
+  .brand {
+    flex-shrink: 1;
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .brand-text {
+    min-width: 0;
+  }
+
+  .brand-logo {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-title {
+    font-size: 17px;
+  }
+
+  .brand-subtitle {
+    font-size: 11px;
+  }
+
+  .nav-toggle {
+    width: 42px;
+    height: 42px;
+  }
+
+  .hero {
+    min-height: 0;
+    padding: 32px 22px 28px;
+    border-radius: 14px;
+  }
+
+  .hero h1 {
+    margin-bottom: 12px;
+    font-size: clamp(1.7rem, 7vw, 2.05rem);
+    line-height: 1.15;
+  }
+
+  .hero-subtitle {
+    margin-bottom: 20px;
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+
+  .hero-search {
+    padding: 6px 6px 6px 14px;
+  }
+
+  .hero-search input {
+    padding: 11px 8px;
+    font-size: 14px;
+  }
+
+  .search-submit {
+    min-width: 112px;
+    padding-inline: 20px;
+  }
+
+  .hero-badges {
+    gap: 8px;
+    margin-top: 18px;
+  }
+
+  .hero-badge {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .section {
+    padding-top: 36px;
+  }
+
+  .section-title {
+    font-size: 1.45rem;
+  }
+
+  .view-all {
+    font-size: 13px;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .book-card {
+    padding: 20px 16px 16px;
+  }
+
+  .book-cover {
+    width: 100px;
+    height: 150px;
+  }
+
+  .book-title {
+    font-size: 16px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .category-card,
+  .category-card:last-child {
+    grid-column: auto;
+    min-height: 104px;
+    padding: 18px 20px;
+  }
+
+  .category-name {
+    font-size: 21px;
+  }
+
+  .results-head {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .results-summary {
+    font-size: 13px;
+  }
+
+  .page-banner-inner {
+    padding: 28px 22px 30px;
+  }
+
+  .page-banner h1 {
+    font-size: 1.8rem;
+  }
+
+  .page-intro {
+    font-size: 14.5px;
+  }
+
+  .catalogue-search {
+    margin-top: 20px;
+  }
+
+  .catalogue-section {
+    padding-top: 28px;
+  }
+
+  .filter-groups {
+    display: block;
+  }
+
+  .filter-group + .filter-group {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+
+  .catalogue-toolbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .catalogue-count {
+    font-size: 13px;
+  }
+
+  .section-lead {
+    font-size: 14.5px;
+  }
+
+  .collection-grid,
+  .path-grid,
+  .guide-grid,
+  .value-grid,
+  .toolkit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-card {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .callout {
+    padding: 24px 22px;
+  }
+
+  .callout h2 {
+    font-size: 20px;
+  }
+
+  .detail-title {
+    font-size: 1.9rem;
+  }
+
+  .detail-cover-panel {
+    max-width: 330px;
+    padding: 24px;
+  }
+
+  .detail-description {
+    font-size: 15px;
+  }
+
+  .reader-article {
+    padding: 24px 20px 28px;
+  }
+
+  .related-section {
+    margin-top: 34px;
+    padding-top: 28px;
+  }
+
+  .help-actions {
+    width: 100%;
+  }
+
+  .help-toggle {
+    flex: 1;
+  }
+
+  .book-modal__panel {
+    padding: 26px 20px;
+  }
+
+  .modal-book {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .modal-cover-wrap {
+    display: flex;
+    justify-content: center;
+  }
+
+  .modal-cover {
+    width: 150px;
+  }
+
+  .modal-title {
+    padding-right: 32px;
+    font-size: 1.55rem;
+  }
+
+  .site-footer {
+    margin-top: 48px;
+  }
+
+  .footer-inner {
+    padding-block: 22px;
+    font-size: 12.5px;
+    line-height: 1.7;
+  }
+
+  .footer-sep {
+    margin-inline: 5px;
+  }
+}
+
+/* ---------- Compact phone: book cards become horizontal ---------- */
+@media (max-width: 560px) {
+  .book-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .book-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    text-align: left;
+  }
+
+  .book-cover {
+    width: 82px;
+    height: 123px;
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .book-info {
+    align-items: flex-start;
+  }
+
+  .book-title {
+    margin-bottom: 6px;
+    font-size: 16px;
+  }
+
+  .genre-badge {
+    margin-bottom: 7px;
+  }
+
+  .book-availability {
+    margin-top: 0;
+    font-size: 12px;
+  }
+
+  .detail-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-actions .btn {
+    flex: 1 1 auto;
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Small phone ---------- */
+@media (max-width: 520px) {
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-title {
+    font-size: 15.5px;
+    line-height: 1.25;
+  }
+
+  .brand-subtitle {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 1.65rem;
+  }
+
+  .hero-search {
+    flex-wrap: wrap;
+    padding: 8px;
+  }
+
+  .hero-search .search-icon {
+    margin-left: 4px;
+  }
+
+  .hero-search input {
+    padding: 10px 8px;
+    flex-basis: 60%;
+  }
+
+  .search-submit {
+    flex: 1 0 100%;
+    width: 100%;
+    margin-top: 4px;
+    padding-block: 13px;
+  }
+
+  .hero-badges {
+    gap: 6px;
+  }
+
+  .hero-badge {
+    font-size: 11.5px;
+  }
+
+  .book-title {
+    font-size: 16.5px;
+  }
+
+  .category-icon {
+    width: 52px;
+    height: 52px;
+  }
+
+  .category-name {
+    font-size: 20px;
+  }
+
+  .category-desc {
+    font-size: 12.5px;
+  }
+
+  .page-banner h1 {
+    font-size: 1.7rem;
+  }
+
+  .catalogue-empty {
+    padding: 38px 18px;
+  }
+
+  .sort-control {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .sort-control select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .collection-card {
+    padding: 20px;
+  }
+
+  .callout {
+    padding: 22px 18px;
+  }
+
+  .callout-actions {
+    width: 100%;
+  }
+
+  .callout-actions .btn {
+    width: 100%;
+  }
+
+  .form-actions {
+    align-items: stretch;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+  }
+
+  .help-search {
+    flex-basis: 100%;
+  }
+
+  .detail-error {
+    padding: 32px 20px;
+  }
+
+  .footer-sep {
+    margin-inline: 3px;
+  }
+}

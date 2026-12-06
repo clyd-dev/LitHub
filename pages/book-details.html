@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-root="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View a library resource record from the AB English Program digital library, including formats, availability, publication details, and related titles.">
+  <meta name="theme-color" content="#123B68">
+  <title>Resource Details — Digital Library &amp; Information Hub</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+
+  <script src="../js/main.js" defer></script>
+  <script src="../data/library-data.js" defer></script>
+  <script src="../js/search.js" defer></script>
+  <script src="../js/book-details.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Digital Library and Information Hub — go to homepage">
+        <img class="brand-logo" src="../assets/images/logo.svg" alt="" width="50" height="50">
+        <span class="brand-text">
+          <span class="brand-title">Digital Library &amp; Information Hub</span>
+          <span class="brand-subtitle">AB English Program</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link is-active" href="catalogue.html" aria-current="page">Catalogue</a></li>
+          <li><a class="nav-link" href="collections.html">Collections</a></li>
+          <li><a class="nav-link" href="resources.html">Resources</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a class="btn btn-primary" href="catalogue.html">Browse Library</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section detail-page">
+      <div class="container">
+        <nav class="breadcrumb detail-breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb-list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li id="detail-crumb" aria-current="page">Resource</li>
+          </ol>
+        </nav>
+
+        <div id="detail-root" aria-live="polite">
+          <h1 class="sr-only">Resource details</h1>
+          <p class="status-message">Loading resource…</p>
+        </div>
+
+        <noscript>
+          <p class="status-message status-message--error">This resource page needs JavaScript to read the library record. Please enable JavaScript and reload the page, or browse the catalogue directly.</p>
+        </noscript>
+
+        <section class="related-section" id="related-section" aria-labelledby="related-title" hidden>
+          <div class="section-head">
+            <h2 class="section-title" id="related-title">More in this collection</h2>
+            <a class="view-all" href="catalogue.html">View catalogue
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12h16M14 6l6 6-6 6"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="book-grid related-grid" id="related-grid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">© <span id="copyright-year">2026</span> Digital Library &amp; Information Hub</span>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <span>AB English Program</span>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="help.html">Help</a>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </footer>
+</body>
+</html>

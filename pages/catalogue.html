@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-root="..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the complete AB English Program digital library catalogue. Search and filter eBooks, poetry, fiction, grammar guides, and study resources.">
+  <meta name="theme-color" content="#123B68">
+  <title>Library Catalogue — Digital Library &amp; Information Hub</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+
+  <script src="../js/main.js" defer></script>
+  <script src="../data/library-data.js" defer></script>
+  <script src="../js/search.js" defer></script>
+  <script src="../js/book-modal.js" defer></script>
+  <script src="../js/catalogue.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Digital Library and Information Hub — go to homepage">
+        <img class="brand-logo" src="../assets/images/logo.svg" alt="" width="50" height="50">
+        <span class="brand-text">
+          <span class="brand-title">Digital Library &amp; Information Hub</span>
+          <span class="brand-subtitle">AB English Program</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link is-active" href="catalogue.html" aria-current="page">Catalogue</a></li>
+          <li><a class="nav-link" href="collections.html">Collections</a></li>
+          <li><a class="nav-link" href="resources.html">Resources</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a class="btn btn-primary" href="#catalogue-results">Browse Library</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================= CATALOGUE BANNER ================= -->
+    <section class="page-banner" aria-labelledby="catalogue-title">
+      <div class="container">
+        <div class="page-banner-inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol class="breadcrumb-list">
+              <li><a href="../index.html">Home</a></li>
+              <li aria-current="page">Catalogue</li>
+            </ol>
+          </nav>
+
+          <h1 id="catalogue-title">Library Catalogue</h1>
+          <p class="page-intro">Search and filter the complete collection of books, study guides, and literary resources available to AB English students.</p>
+
+          <form class="hero-search catalogue-search" role="search" action="catalogue.html" method="get">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-3.6-3.6"></path>
+              </svg>
+            </span>
+            <label class="sr-only" for="catalogue-search-input">Search the catalogue by title, author, or keyword</label>
+            <input id="catalogue-search-input" type="search" name="q" placeholder="Search by title, author, or keyword..." autocomplete="off">
+            <button class="btn btn-primary search-submit" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATALOGUE ================= -->
+    <section class="section catalogue-section" aria-labelledby="catalogue-results-heading">
+      <div class="container catalogue-layout">
+        <aside class="filter-panel" aria-labelledby="filters-title">
+          <div class="filter-head">
+            <h2 class="filter-title" id="filters-title">Filters</h2>
+            <button class="clear-filters" id="clear-filters" type="button">Clear all</button>
+          </div>
+
+          <form id="filters-form">
+            <div class="filter-groups">
+              <div class="filter-group">
+                <h3 class="filter-legend" id="category-legend">Category</h3>
+                <div class="filter-options" id="category-filters" role="group" aria-labelledby="category-legend"></div>
+              </div>
+
+              <div class="filter-group">
+                <h3 class="filter-legend" id="type-legend">Resource type</h3>
+                <div class="filter-options" id="type-filters" role="group" aria-labelledby="type-legend"></div>
+              </div>
+
+              <div class="filter-group">
+                <h3 class="filter-legend" id="format-legend">Format</h3>
+                <div class="filter-options" id="format-filters" role="group" aria-labelledby="format-legend"></div>
+              </div>
+            </div>
+          </form>
+        </aside>
+
+        <div class="catalogue-main" id="catalogue-results">
+          <h2 class="sr-only" id="catalogue-results-heading">Catalogue results</h2>
+
+          <div class="catalogue-toolbar">
+            <p class="catalogue-count" id="catalogue-count" role="status" aria-live="polite">Loading catalogue…</p>
+            <div class="sort-control">
+              <label for="sort-select">Sort by</label>
+              <select id="sort-select">
+                <option value="title-asc">Title A–Z</option>
+                <option value="title-desc">Title Z–A</option>
+                <option value="author-asc">Author A–Z</option>
+                <option value="newest">Recently added</option>
+                <option value="oldest">Earliest added</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="active-filters" id="active-filters" aria-label="Active filters" hidden></div>
+
+          <p class="status-message" id="catalogue-status">Loading catalogue…</p>
+          <div class="book-grid catalogue-grid" id="catalogue-grid" aria-labelledby="catalogue-results-heading"></div>
+
+          <noscript>
+            <p class="status-message status-message--error">The catalogue needs JavaScript to search and filter the library records. Please enable JavaScript and reload the page.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">© <span id="copyright-year">2026</span> Digital Library &amp; Information Hub</span>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <span>AB English Program</span>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="help.html">Help</a>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="privacy.html">Privacy Policy</a>
+      <span class="footer-sep" aria-hidden="true">•</span>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </footer>
+
+  <!-- ================= BOOK DETAILS MODAL ================= -->
+  <dialog class="book-modal" id="book-modal" aria-labelledby="book-modal-title">
+    <div class="book-modal__panel">
+      <button class="book-modal__close" id="book-modal-close" type="button" aria-label="Close book details">&times;</button>
+      <div id="book-modal-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>
