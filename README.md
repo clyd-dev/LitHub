@@ -1,4 +1,4 @@
-# Digital Library & Information Hub — AB English Program
+# Digital Library & Information Hub — LitHub
 
 A static, front-end-only digital library for the AB English Program. The site is
 built with plain HTML5, CSS3, and vanilla JavaScript. No frameworks, backend,
